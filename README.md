@@ -49,6 +49,21 @@ japan-roadtrip-guide/
 Every day lists the prefecture(s) covered, driving distance and time, morning and afternoon stops, lunch and dinner, shopping, and where to stay.
 每一天都列出:經過的都道府縣、行車里程與時間、上午與下午景點、午餐與晚餐、購物、住宿。
 
+## Direction & Routing Notes / 順行與方向說明
+
+Each loop can be driven clockwise or anticlockwise; the direction was chosen per region so the route flows without backtracking.
+每條環線可順時針或逆時針行駛；方向是按各地情況選的，以保持順行、不走回頭路。
+
+- **北海道**：順時針（札幌 → 小樽 → 函館 → 道東 → 旭川 → 札幌），以先去函館、再繞道東為序。 / Clockwise, so Hakodate comes before the eastern loop.
+- **東北**：順時針（仙台 → 平泉 → 角館 → 弘前 → 男鹿 → 鶴岡 → 藏王 → 會津 → 仙台）。 / Clockwise from Sendai.
+- **關東**：逆時針（東京 → 草津 → 秩父 → 日光 → 銚子 → 館山 → 箱根 → 東京），東北角先走，回程沿灣西。 / Anticlockwise; cross Tokyo Bay by ferry at Chiba–Kanagawa.
+- **中部**：先北陸後南部的「8 字」環，能登半島自成一圈；伊豆不必折返。 / North loop then south loop; Noto is its own loop.
+- **近畿**：由大阪先向西（神戶 → 姬路 → 城崎），繞琵琶湖，再南下和歌山、經伊勢回大阪。 / West first, then the Biwa Lake and Kumano loop.
+- **中國**：沿山陽道東行前先繞道山陰（廣島 → 萩 → 出雲 → 鳥取 → 倉敷 → 廣島）。 / The San'in coast sits inside the loop.
+- **四國**：逆時針（松山 → 今治 → 高松 → 高知 → 宇和島 → 松山）。 / Anticlockwise around the island.
+- **九州**：順時針（福岡 → 別府 → 宮崎 → 鹿兒島 → 長崎 → 阿蘇 → 福岡）。 / Clockwise; optional north-line variant is noted on D7.
+- **沖繩**：由那霸向南，再沿 58 號北上西海岸，經東海岸返回。 / South first, then up the west coast, back along the east.
+
 ## Notes / 備註
 
 - Distances and times are estimates; check road conditions before driving. / 里程與時間為估算，出發前查路況。
