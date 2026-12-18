@@ -47,7 +47,10 @@ japan-roadtrip-guide/
 ## How Each Day Is Planned / 每日行程格式
 
 Every day lists the prefecture(s) covered, driving distance and time, morning and afternoon stops, lunch and dinner, shopping, and where to stay.
-每一天都列出:經過的都道府縣、行車里程與時間、上午與下午景點、午餐與晚餐、購物、住宿。
+每一天都列出：經過的都道府縣、行車里程與時間、上午與下午景點、午餐與晚餐、購物、住宿。
+
+- Prose and table cells use Traditional Chinese punctuation（full-width commas and brackets）. / 內文與表格統一使用繁體中文全形標點。
+- Japanese place and food names are written in Traditional Chinese characters, with romaji where useful. / 日本地名與食物名用漢字，必要時附羅馬拼音。
 
 ## Direction & Routing Notes / 順行與方向說明
 
