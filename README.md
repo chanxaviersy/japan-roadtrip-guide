@@ -46,8 +46,8 @@ japan-roadtrip-guide/
 
 ## How Each Day Is Planned / 每日行程格式
 
-Every day lists driving distance and time, morning and afternoon stops, lunch and dinner, shopping, and where to stay.
-每一天都列出：行車里程與時間、上午與下午景點、午餐與晚餐、購物、住宿。
+Every day lists the prefecture(s) covered, driving distance and time, morning and afternoon stops, lunch and dinner, shopping, and where to stay.
+每一天都列出:經過的都道府縣、行車里程與時間、上午與下午景點、午餐與晚餐、購物、住宿。
 
 ## Notes / 備註
 
